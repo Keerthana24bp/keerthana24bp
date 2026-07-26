@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there 👋 I'm Keerthana
+🎓 B.Tech in Computer Science and Engineering, Amrita Vishwa Vidyapeetham
+💻 Full Stack Developer 
 
-<!--
-**Keerthana24bp/keerthana24bp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm passionate about building scalable web applications and creating clean, user-friendly experiences. I enjoy working across both frontend and backend, learning new technologies, and solving real-world problems.
 
-Here are some ideas to get you started:
+## 🚀 Currently Working On
+- Full Stack Web Development
+- Building scalable applications with React, Next.js, Node.js & Fastify
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 Tech Stack
+- React.js
+- Next.js
+- Node.js
+- Fastify
+- JavaScript
+- TypeScript
+- HTML5
+- CSS3
+- Tailwind CSS
+- Git & GitHub
+- REST APIs
+- Postman
+
+## 🤝 Looking to Collaborate On
+- Open Source Projects
+- Full Stack Web Applications
+
