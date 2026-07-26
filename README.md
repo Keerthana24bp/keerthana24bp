@@ -26,3 +26,11 @@ I'm passionate about building scalable web applications and creating clean, user
 - Open Source Projects
 - Full Stack Web Applications
 
+About myself:
+📫 How to reach me : bpkeerthana42@gmail.com
+connect with me ### 📫 Connect with me
+<p align="left">
+<a href="https://www.linkedin.com/in/your-profile" target="blank">
+<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" />
+</a>
+</p>
