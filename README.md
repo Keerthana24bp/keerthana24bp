@@ -4,7 +4,7 @@
 
 I'm passionate about building scalable web applications and creating clean, user-friendly experiences. I enjoy working across both frontend and backend, learning new technologies, and solving real-world problems.
 
-## 🚀 Currently Working On
+##  Currently Working On
 - Full Stack Web Development
 - Building scalable applications with React, Next.js, Node.js & Fastify
 
